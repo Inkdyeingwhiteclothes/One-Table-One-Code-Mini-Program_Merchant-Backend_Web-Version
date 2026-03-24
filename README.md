@@ -32,3 +32,4 @@
 - `/` 查看登录状态
 - `/dashboard` 会先做登录态校验，通过后可调用云函数
 "# One-Table-One-Code-Mini-Program_QR-Code-Generation-End" 
+"# One-Table-One-Code-Mini-Program_Merchant-Backend_Web-Version" 
